@@ -1,0 +1,5 @@
+{
+  "name": "Gemini FullStack Agent",
+  "description": "A professional frontend for Gemini CLI with split-pane chat/preview, MCP configuration, and GitHub/Supabase integrations.",
+  "requestFramePermissions": []
+}
